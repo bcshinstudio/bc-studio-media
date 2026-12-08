@@ -1,0 +1,62 @@
+{
+    "schemaVersion": "1.0",
+    "projects": [
+        {
+            "projectId": "P01",
+            "path": "solaria/"
+        },
+        {
+            "projectId": "P02",
+            "path": "montaspace/"
+        },
+        {
+            "projectId": "P03",
+            "path": "montaspace-studio/"
+        },
+        {
+            "projectId": "P04",
+            "path": "wellspring/"
+        },
+        {
+            "projectId": "P05",
+            "path": "shinah/"
+        },
+        {
+            "projectId": "P06",
+            "path": "bc-map-studio/"
+        },
+        {
+            "projectId": "P07",
+            "path": "hvac-r-field-tool/"
+        },
+        {
+            "projectId": "P08",
+            "path": "pt-calculator/"
+        },
+        {
+            "projectId": "P09",
+            "path": "zombie-outbreak-simulator/"
+        },
+        {
+            "projectId": "P10",
+            "path": "wait-before-you-buy/"
+        },
+        {
+            "projectId": "P11",
+            "path": "bc-narration-studio/"
+        },
+        {
+            "projectId": "P12",
+            "path": "bc-emotion-engine/"
+        },
+        {
+            "projectId": "P13",
+            "path": "bc-arf/"
+        },
+        {
+            "projectId": "P14",
+            "path": "bc-studio-sync/"
+        }
+    ],
+    "assets": []
+}
