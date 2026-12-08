@@ -58,5 +58,30 @@
             "path": "bc-studio-sync/"
         }
     ],
-    "assets": []
+    "assets": [
+        {
+            "assetId": "P01-COVER-001",
+            "projectId": "P01",
+            "type": "image",
+            "role": "cover",
+            "version": "1.0",
+            "file": "solaria/images/p01-cover-001-v1.0.webp",
+            "sha256": "54e2ec4806322676af7b777e7e0e89ff7c0f83a99301812a2cd86ce1ce978212",
+            "bytes": 199880,
+            "alt": "Sunrise over Seon-Bara village, with mountains and a lake",
+            "approvalStatus": "approved"
+        },
+        {
+            "assetId": "P01-VIDEO-001",
+            "projectId": "P01",
+            "type": "video",
+            "role": "video",
+            "version": "1.0",
+            "file": "solaria/videos/p01-video-001-v1.0.mp4",
+            "sha256": "4a3825ef6dae427bf80670edcd2402d13d60b1e06ff960c70a99fe90f87ddeca",
+            "bytes": 1762880,
+            "alt": "Seon-Bara dawn environmental motion and ambience prototype",
+            "approvalStatus": "approved"
+        }
+    ]
 }
