@@ -1,87 +1,375 @@
 {
-    "schemaVersion": "1.0",
-    "projects": [
-        {
-            "projectId": "P01",
-            "path": "solaria/"
-        },
-        {
-            "projectId": "P02",
-            "path": "montaspace/"
-        },
-        {
-            "projectId": "P03",
-            "path": "montaspace-studio/"
-        },
-        {
-            "projectId": "P04",
-            "path": "wellspring/"
-        },
-        {
-            "projectId": "P05",
-            "path": "shinah/"
-        },
-        {
-            "projectId": "P06",
-            "path": "bc-map-studio/"
-        },
-        {
-            "projectId": "P07",
-            "path": "hvac-r-field-tool/"
-        },
-        {
-            "projectId": "P08",
-            "path": "pt-calculator/"
-        },
-        {
-            "projectId": "P09",
-            "path": "zombie-outbreak-simulator/"
-        },
-        {
-            "projectId": "P10",
-            "path": "wait-before-you-buy/"
-        },
-        {
-            "projectId": "P11",
-            "path": "bc-narration-studio/"
-        },
-        {
-            "projectId": "P12",
-            "path": "bc-emotion-engine/"
-        },
-        {
-            "projectId": "P13",
-            "path": "bc-arf/"
-        },
-        {
-            "projectId": "P14",
-            "path": "bc-studio-sync/"
-        }
-    ],
-    "assets": [
-        {
-            "assetId": "P01-COVER-001",
-            "projectId": "P01",
-            "type": "image",
-            "role": "cover",
-            "version": "1.0",
-            "file": "solaria/images/p01-cover-001-v1.0.webp",
-            "sha256": "54e2ec4806322676af7b777e7e0e89ff7c0f83a99301812a2cd86ce1ce978212",
-            "bytes": 199880,
-            "alt": "Sunrise over Seon-Bara village, with mountains and a lake",
-            "approvalStatus": "approved"
-        },
-        {
-            "assetId": "P01-VIDEO-001",
-            "projectId": "P01",
-            "type": "video",
-            "role": "video",
-            "version": "1.0",
-            "file": "solaria/videos/p01-video-001-v1.0.mp4",
-            "sha256": "4a3825ef6dae427bf80670edcd2402d13d60b1e06ff960c70a99fe90f87ddeca",
-            "bytes": 1762880,
-            "alt": "Seon-Bara dawn environmental motion and ambience prototype",
-            "approvalStatus": "approved"
-        }
-    ]
+  "schemaVersion": "1.0",
+  "projects": [
+    {
+      "projectId": "P01",
+      "path": "solaria/"
+    },
+    {
+      "projectId": "P02",
+      "path": "montaspace/"
+    },
+    {
+      "projectId": "P03",
+      "path": "montaspace-studio/"
+    },
+    {
+      "projectId": "P04",
+      "path": "wellspring/"
+    },
+    {
+      "projectId": "P05",
+      "path": "shinah/"
+    },
+    {
+      "projectId": "P06",
+      "path": "bc-map-studio/"
+    },
+    {
+      "projectId": "P07",
+      "path": "hvac-r-field-tool/"
+    },
+    {
+      "projectId": "P08",
+      "path": "pt-calculator/"
+    },
+    {
+      "projectId": "P09",
+      "path": "zombie-outbreak-simulator/"
+    },
+    {
+      "projectId": "P10",
+      "path": "wait-before-you-buy/"
+    },
+    {
+      "projectId": "P11",
+      "path": "bc-narration-studio/"
+    },
+    {
+      "projectId": "P12",
+      "path": "bc-emotion-engine/"
+    },
+    {
+      "projectId": "P13",
+      "path": "bc-arf/"
+    },
+    {
+      "projectId": "P14",
+      "path": "bc-studio-sync/"
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "P01-COVER-001",
+      "projectId": "P01",
+      "type": "image",
+      "role": "cover",
+      "version": "1.0",
+      "file": "solaria/images/p01-cover-001-v1.0.webp",
+      "sha256": "54e2ec4806322676af7b777e7e0e89ff7c0f83a99301812a2cd86ce1ce978212",
+      "bytes": 199880,
+      "alt": "Sunrise over Seon-Bara village, with mountains and a lake",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-VIDEO-001",
+      "projectId": "P01",
+      "type": "video",
+      "role": "video",
+      "version": "1.0",
+      "file": "solaria/videos/p01-video-001-v1.0.mp4",
+      "sha256": "4a3825ef6dae427bf80670edcd2402d13d60b1e06ff960c70a99fe90f87ddeca",
+      "bytes": 1762880,
+      "alt": "Seon-Bara dawn environmental motion and ambience prototype",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-MAP-ATLAS-IMG",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-map-atlas-img.jpg",
+      "sha256": "ad7cf4f7c7c6813d982176d1d4f3d18e47eff8b568408428b087b9173b3e7fa8",
+      "bytes": 335826,
+      "alt": "Political Atlas of Solaria",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-MAP-ATLAS-THUMB",
+      "projectId": "P01",
+      "type": "image",
+      "role": "thumbnail",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-map-atlas-thumb.jpg",
+      "sha256": "0576ad264ba86d75a7217fb95f96c4a85b016e131274307673957e30181a2a81",
+      "bytes": 50678,
+      "alt": "Political Atlas of Solaria",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-MAP-CLEAN-IMG",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-map-clean-img.jpg",
+      "sha256": "d1ec6b6f7105d22aac8540908a9ef20fa2abe7f88258876e9f01218c4930d22b",
+      "bytes": 114114,
+      "alt": "Political Map · Clean View",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-MAP-CLEAN-THUMB",
+      "projectId": "P01",
+      "type": "image",
+      "role": "thumbnail",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-map-clean-thumb.jpg",
+      "sha256": "3f3aac30ec5e211ced1e4d01b0fdc05a2e5f3c7e988bb8e3e07b1ef363d8c9e5",
+      "bytes": 15794,
+      "alt": "Political Map · Clean View",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-MAP-LANDMARKS-IMG",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-map-landmarks-img.jpg",
+      "sha256": "58f1fd66d33d701c137c647372e25da43179fc14c460996ba15bd6b271c2d073",
+      "bytes": 127540,
+      "alt": "Political Map · Landmarks",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-MAP-LANDMARKS-THUMB",
+      "projectId": "P01",
+      "type": "image",
+      "role": "thumbnail",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-map-landmarks-thumb.jpg",
+      "sha256": "4fdd7ba7ef789050528d55f432f70d7ce7a160dd0c8271f48d76a3c220836f8d",
+      "bytes": 17835,
+      "alt": "Political Map · Landmarks",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-SYSTEM-TREE-IMG",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-system-tree-img.jpg",
+      "sha256": "a5c2ecde9580b325d11c23dfb1433dc1a3004ddb188b3489884307ffdaaebde4",
+      "bytes": 99692,
+      "alt": "Progression Atlas · Interactive Prototype",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-SYSTEM-TREE-THUMB",
+      "projectId": "P01",
+      "type": "image",
+      "role": "thumbnail",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-system-tree-thumb.jpg",
+      "sha256": "81e33caace22af8070185267c15f4439233ad59b18348dd447a171e18b0cdcec",
+      "bytes": 27673,
+      "alt": "Progression Atlas · Interactive Prototype",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-SYSTEM-PATHS-IMG",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-system-paths-img.jpg",
+      "sha256": "0c1a9c8a7a81f6fd8cb846a67fd67b603aff6db0555b64da07721d2958cea118",
+      "bytes": 29729,
+      "alt": "Promotion Path Explorer",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-SYSTEM-PATHS-THUMB",
+      "projectId": "P01",
+      "type": "image",
+      "role": "thumbnail",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-system-paths-thumb.jpg",
+      "sha256": "c508ffd0a3d8ac8be1fe8804d9b7bcaf48480f0b600a760cba5cd0c097d5cb27",
+      "bytes": 20189,
+      "alt": "Promotion Path Explorer",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-VISUAL-BANNER-IMG",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-visual-banner-img.jpg",
+      "sha256": "b878fe48a27a87eaa8890fc89ce37e5c22a77b9302f863db72117025992d22cb",
+      "bytes": 90198,
+      "alt": "Solaria Website Banner Artwork",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-VISUAL-BANNER-THUMB",
+      "projectId": "P01",
+      "type": "image",
+      "role": "thumbnail",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-visual-banner-thumb.jpg",
+      "sha256": "9f866cef000ec1b3c1272f7f3a02ac1c6a51530e55ba58153b935359fa75fc50",
+      "bytes": 11955,
+      "alt": "Solaria Website Banner Artwork",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-VISUAL-THEME-IMG",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-visual-theme-img.jpg",
+      "sha256": "8661c16ab20ef2037b96ad995548e7e66cb446e9f1b38f17bd067ed23185efe4",
+      "bytes": 39745,
+      "alt": "Midnight Cartography Texture",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-VISUAL-THEME-THUMB",
+      "projectId": "P01",
+      "type": "image",
+      "role": "thumbnail",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-visual-theme-thumb.jpg",
+      "sha256": "76719c326899ab179d93e367a6290bef925a486248878bed9efcee089f6c3507",
+      "bytes": 4408,
+      "alt": "Midnight Cartography Texture",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-VISUAL-SITE-IMG",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-visual-site-img.jpg",
+      "sha256": "c6142869aa4dde4d1728ae27a59625717319daae360c84e4a00e4d01ad41c7ac",
+      "bytes": 122700,
+      "alt": "Solaria Project Website",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-VISUAL-SITE-THUMB",
+      "projectId": "P01",
+      "type": "image",
+      "role": "thumbnail",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-visual-site-thumb.jpg",
+      "sha256": "fe15e927504536c1b366255c2f8944fd77e7c2c51724b495309295dc45ac3db5",
+      "bytes": 18131,
+      "alt": "Solaria Project Website",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-G01",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-g01.webp",
+      "sha256": "8b0a1cbaaf3426428cc3e8a34a77fc27e3d49f4198ee7a9b38891b607ecdb9c1",
+      "bytes": 88844,
+      "alt": "Lyra — facial identity",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-G02",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-g02.webp",
+      "sha256": "41f7d57da847eb12320c01282616c17ae5c3cd4221acbe48d64c2b6cf754645e",
+      "bytes": 67684,
+      "alt": "Lyra — ceremonial attire",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-G08",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-g08.webp",
+      "sha256": "507c28b090fd56c67129d58db931269b2b9e79e6a66d95ecc772357c580440bd",
+      "bytes": 61476,
+      "alt": "Seon-Yeon — identity",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-G13",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-g13.webp",
+      "sha256": "ec6de4b60f9574156f4ccc3a8d4a921af3ac311f99728a7d0a5bfbed3fc86da3",
+      "bytes": 109964,
+      "alt": "Traditional architecture",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-G32",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-g32.webp",
+      "sha256": "88d8859bfd2803999c5014dff38fb19fbf167f8530ba1bb3e68635caac6c891d",
+      "bytes": 51074,
+      "alt": "Void Proctor",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-G34",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-g34.webp",
+      "sha256": "41e368b2f5bb9d566db5eab93eca426ed1195cf98a7ffcb0a99aac6bcb8875d6",
+      "bytes": 58952,
+      "alt": "Rift Savant",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-G36",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-g36.webp",
+      "sha256": "be560b44cdd2708429ca5a9fe5115d1287055359f0604406402dadcec5882e18",
+      "bytes": 425952,
+      "alt": "Royal guesthouse — cinematic art",
+      "approvalStatus": "approved"
+    },
+    {
+      "assetId": "P01-GALLERY-G37",
+      "projectId": "P01",
+      "type": "image",
+      "role": "gallery",
+      "version": "1.0",
+      "file": "solaria/images/gallery-v1.4/p01-gallery-g37.webp",
+      "sha256": "02c4e2dadf76a1e8bfe7dbff2b9af0bc77ceb829ad6751a6ed781743877aca02",
+      "bytes": 287056,
+      "alt": "Lyra at the window",
+      "approvalStatus": "approved"
+    }
+  ]
 }
