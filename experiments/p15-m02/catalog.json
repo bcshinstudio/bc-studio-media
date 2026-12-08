@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "experiment": "P15-M02",
-  "revision": "A",
+  "revision": "B",
   "entries": [
     {
       "id": "synthetic-1",
@@ -14,6 +14,14 @@
     {
       "id": "synthetic-3",
       "title": "Synthetic artwork 3"
+    },
+    {
+      "id": "synthetic-4",
+      "title": "Synthetic artwork 4"
+    },
+    {
+      "id": "synthetic-5",
+      "title": "Synthetic artwork 5"
     }
   ]
 }
